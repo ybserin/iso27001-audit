@@ -1,0 +1,6 @@
+# Raw coursework files excluded until manually anonymized
+*.docx
+*.xlsx
+*.pdf
+.env
+.DS_Store
